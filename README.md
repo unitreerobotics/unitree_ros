@@ -27,6 +27,7 @@ Every robot model lives under [`robots/`](robots). See [`robots/README.md`](robo
 | H1 | Humanoid | [`h1_description`](robots/h1_description) | 19 (45) |
 | H1-2 | Humanoid | [`h1_2_description`](robots/h1_2_description) | 27 (51) |
 | H2 | Humanoid | [`h2_description`](robots/h2_description) | 31 |
+| H2-A | Humanoid | [`h2a_description`](robots/h2a_description) | 19 |
 | H2 Plus | Humanoid | [`h2_plus`](robots/h2_plus) | 31 (75) |
 | H2-X | Humanoid | [`h2x_description`](robots/h2x_description) | 31 (37) |
 | R1 | Humanoid | [`r1_description`](robots/r1_description) | 26 |

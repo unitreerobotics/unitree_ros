@@ -9,7 +9,7 @@ Directories without a `package.xml` are plain model assets: they can be loaded d
 | :--- | ---: | :--- |
 | Quadrupeds | 9 | A1, A2, AlienGo, As2, B1, B2, Go1, Go2, Laikago |
 | Wheeled quadrupeds | 3 | As2-W, B2-W, Go2-W |
-| Humanoids | 9 | G1, G1+, G1 with BrainCo Hand, H1, H1-2, H2, H2 Plus, H2-X, R1, R1 Air |
+| Humanoids | 10 | G1, G1+, G1 with BrainCo Hand, H1, H1-2, H2, H2-A, H2 Plus, H2-X, R1, R1 Air |
 | Wheeled humanoids | 2 | G1-D, H2-D |
 | Mobile manipulators | 2 | AlienGo with Z1, R1-A7-D |
 | Robotic arms | 4 | Z1, R1-7a, R1-A5, R1-A7 |
@@ -49,7 +49,8 @@ Directories without a `package.xml` are plain model assets: they can be loaded d
 | G1 with BrainCo Hand | [`g1_with_brainco_hand`](g1_with_brainco_hand) | URDF | 61 | Single 29-DOF URDF with BrainCo hands; no catkin package |
 | H1 | [`h1_description`](h1_description) | URDF + MJCF | 19 (45) | `display.launch`, `gazebo.launch`; `h1_with_hand.urdf` (45); `mjcf/` |
 | H1-2 | [`h1_2_description`](h1_2_description) | URDF + MJCF | 27 (51) | `h1_2_handless.urdf` (27), `h1_2_with_FTP_hand.urdf` (51); MJCF |
-| H2 | [`h2_description`](h2_description) | URDF + MJCF | 31 | `H2.urdf` (31), `H2-A.urdf` (19, fixed base), `H2_loop` (closed-loop ankle, 37 motor joints), DAE variant; MJCF |
+| H2 | [`h2_description`](h2_description) | URDF + MJCF | 31 | `H2.urdf` (31), `H2_loop` (closed-loop ankle, 37 motor joints), DAE variant; MJCF |
+| H2-A | [`h2a_description`](h2a_description) | URDF | 19 | Upper-body variant: fixed pelvis base, no legs; waist, arms and head only; no catkin package |
 | H2 Plus | [`h2_plus`](h2_plus) | URDF | 31 (75) | 5-finger hands in the same URDF; no catkin package |
 | H2-X | [`h2x_description`](h2x_description) | URDF | 31 (37) | Adds 6 ankle motor joints; no catkin package |
 | R1 | [`r1_description`](r1_description) | URDF | 26 | Closed-loop ankle linkage; no catkin package |
