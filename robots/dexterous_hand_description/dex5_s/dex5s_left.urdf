@@ -51,7 +51,7 @@
     <parent link="left_palm_link"/>
     <child link="left_thumb_pitch_link"/>
     <axis xyz="0 -1 0"/>
-    <limit lower="-1.57" upper="0" effort="0.6" velocity="11"/>
+    <limit lower="-1.57" upper="0" effort="1.02" velocity="15.2"/>
   </joint>
   <link name="left_thumb_roll_link">
     <inertial>
@@ -80,7 +80,7 @@
     <parent link="left_thumb_pitch_link"/>
     <child link="left_thumb_roll_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.57" upper="0.13" effort="0.6" velocity="11"/>
+    <limit lower="-1.57" upper="0.13" effort="1.02" velocity="15.2"/>
   </joint>
   <link name="left_thumb_yaw1_link">
     <inertial>
@@ -109,7 +109,7 @@
     <parent link="left_thumb_roll_link"/>
     <child link="left_thumb_yaw1_link"/>
     <axis xyz="0 0 -1"/>
-    <limit lower="-1.57" upper="0.17" effort="0.6" velocity="11"/>
+    <limit lower="-1.57" upper="0.17" effort="1.02" velocity="15.2"/>
   </joint>
   <link name="left_thumb_yaw2_link">
     <inertial>
@@ -138,7 +138,7 @@
     <parent link="left_thumb_yaw1_link"/>
     <child link="left_thumb_yaw2_link"/>
     <axis xyz="0 0 -1"/>
-    <limit lower="-0.07" upper="1.62" effort="0.3" velocity="9.3"/>
+    <limit lower="-0.07" upper="1.62" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_thumb_yaw3_link">
     <inertial>
@@ -167,7 +167,7 @@
     <parent link="left_thumb_yaw2_link"/>
     <child link="left_thumb_yaw3_link"/>
     <axis xyz="0 0 -1"/>
-    <limit lower="-0.07" upper="1.62" effort="0.3" velocity="9.3"/>
+    <limit lower="-0.07" upper="1.62" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_thumb-silicone_yaw3_link">
     <inertial>
@@ -280,7 +280,7 @@
     <parent link="left_palm_link"/>
     <child link="left_index-finger_roll1_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.71" upper="0.05" effort="0.6" velocity="11"/>
+    <limit lower="-1.71" upper="0.05" effort="1.02" velocity="15.2"/>
   </joint>
   <link name="left_index-finger_yaw_link">
     <inertial>
@@ -309,7 +309,7 @@
     <parent link="left_index-finger_roll1_link"/>
     <child link="left_index-finger_yaw_link"/>
     <axis xyz="0 0 -1"/>
-    <limit lower="-0.35" upper="0.35" effort="0.3" velocity="9.3"/>
+    <limit lower="-0.35" upper="0.35" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_index-finger_roll2_link">
     <inertial>
@@ -338,7 +338,7 @@
     <parent link="left_index-finger_yaw_link"/>
     <child link="left_index-finger_roll2_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.62" upper="0.07" effort="0.3" velocity="9.3"/>
+    <limit lower="-1.62" upper="0.07" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_index-finger_roll3_link">
     <inertial>
@@ -367,7 +367,7 @@
     <parent link="left_index-finger_roll2_link"/>
     <child link="left_index-finger_roll3_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.62" upper="0.07" effort="0.3" velocity="9.3"/>
+    <limit lower="-1.62" upper="0.07" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_index-finger-silicone_roll3_link">
     <inertial>
@@ -508,7 +508,7 @@
     <parent link="left_palm_link"/>
     <child link="left_middle-finger_roll1_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.71" upper="0.05" effort="0.6" velocity="11"/>
+    <limit lower="-1.71" upper="0.05" effort="1.02" velocity="15.2"/>
   </joint>
   <link name="left_middle-finger_yaw_link">
     <inertial>
@@ -537,7 +537,7 @@
     <parent link="left_middle-finger_roll1_link"/>
     <child link="left_middle-finger_yaw_link"/>
     <axis xyz="0 0 -1"/>
-    <limit lower="-0.35" upper="0.35" effort="0.3" velocity="9.3"/>
+    <limit lower="-0.35" upper="0.35" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_middle-finger_roll2_link">
     <inertial>
@@ -566,7 +566,7 @@
     <parent link="left_middle-finger_yaw_link"/>
     <child link="left_middle-finger_roll2_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.62" upper="0.07" effort="0.3" velocity="9.3"/>
+    <limit lower="-1.62" upper="0.07" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_middle-finger_roll3_link">
     <inertial>
@@ -595,7 +595,7 @@
     <parent link="left_middle-finger_roll2_link"/>
     <child link="left_middle-finger_roll3_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.62" upper="0.07" effort="0.3" velocity="9.3"/>
+    <limit lower="-1.62" upper="0.07" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_middle-finger-silicone_roll3 _link">
     <inertial>
@@ -736,7 +736,7 @@
     <parent link="left_palm_link"/>
     <child link="left_ring-finger_roll1_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.71" upper="0.05" effort="0.6" velocity="11"/>
+    <limit lower="-1.71" upper="0.05" effort="1.02" velocity="15.2"/>
   </joint>
   <link name="left_ring-finger_yaw_link">
     <inertial>
@@ -765,7 +765,7 @@
     <parent link="left_ring-finger_roll1_link"/>
     <child link="left_ring-finger_yaw_link"/>
     <axis xyz="0 0 -1"/>
-    <limit lower="-0.35" upper="0.35" effort="0.3" velocity="9.3"/>
+    <limit lower="-0.35" upper="0.35" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_ring-finger_roll2_link">
     <inertial>
@@ -794,7 +794,7 @@
     <parent link="left_ring-finger_yaw_link"/>
     <child link="left_ring-finger_roll2_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.62" upper="0.07" effort="0.3" velocity="9.3"/>
+    <limit lower="-1.62" upper="0.07" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_ring-finger_roll3_link">
     <inertial>
@@ -823,7 +823,7 @@
     <parent link="left_ring-finger_roll2_link"/>
     <child link="left_ring-finger_roll3_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.62" upper="0.07" effort="0.3" velocity="9.3"/>
+    <limit lower="-1.62" upper="0.07" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_ring-finger-silicone_roll3_link">
     <inertial>
@@ -964,7 +964,7 @@
     <parent link="left_palm_link"/>
     <child link="left_little-finger_pitch_link"/>
     <axis xyz="0 -1 0"/>
-    <limit lower="0" upper="0.43" effort="0.3" velocity="9.3"/>
+    <limit lower="0" upper="0.43" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_little-finger_roll1_link">
     <inertial>
@@ -993,7 +993,7 @@
     <parent link="left_little-finger_pitch_link"/>
     <child link="left_little-finger_roll1_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.71" upper="0.05" effort="0.3" velocity="9.3"/>
+    <limit lower="-1.71" upper="0.05" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_little-finger_yaw_link">
     <inertial>
@@ -1022,7 +1022,7 @@
     <parent link="left_little-finger_roll1_link"/>
     <child link="left_little-finger_yaw_link"/>
     <axis xyz="0 0 -1"/>
-    <limit lower="-0.35" upper="0.35" effort="0.3" velocity="9.3"/>
+    <limit lower="-0.35" upper="0.35" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_little-finger_roll2_link">
     <inertial>
@@ -1051,7 +1051,7 @@
     <parent link="left_little-finger_yaw_link"/>
     <child link="left_little-finger_roll2_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.62" upper="0.07" effort="0.3" velocity="9.3"/>
+    <limit lower="-1.62" upper="0.07" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_little-finger_roll3_link">
     <inertial>
@@ -1080,7 +1080,7 @@
     <parent link="left_little-finger_roll2_link"/>
     <child link="left_little-finger_roll3_link"/>
     <axis xyz="-1 0 0"/>
-    <limit lower="-1.62" upper="0.07" effort="0.3" velocity="9.3"/>
+    <limit lower="-1.62" upper="0.07" effort="0.801" velocity="15.2"/>
   </joint>
   <link name="left_little-finger-silicone_roll3_link">
     <inertial>
