@@ -440,7 +440,7 @@
   <link name="torso_link">
     <inertial>
       <origin xyz="0.000931 0.000346 0.15082" rpy="0 0 0"/>
-      <mass value="6.78"/>
+      <mass value="7.60"/>
       <inertia ixx="0.05905" ixy="3.3302E-05" ixz="-0.0017715" iyy="0.047014" iyz="-2.2399E-05" izz="0.025652"/>
     </inertial>
     <visual>
