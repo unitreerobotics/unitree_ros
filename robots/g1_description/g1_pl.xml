@@ -23,11 +23,11 @@
     <mesh name="right_knee_link" content_type="model/stl" file="right_knee_link.STL" />
     <mesh name="right_ankle_pitch_link" content_type="model/stl" file="right_ankle_pitch_link.STL" />
     <mesh name="right_ankle_roll_link" content_type="model/stl" file="right_ankle_roll_link.STL" />
-    <mesh name="waist_yaw_custom" content_type="model/stl" file="waist_yaw_custom.STL" scale="0.001 0.001 0.001" />
+    <mesh name="waist_yaw_custom" content_type="model/stl" file="waist_yaw_custom.STL" />
     <mesh name="waist_roll_link_rev_1_0" content_type="model/stl" file="waist_roll_link_rev_1_0.STL" />
     <mesh name="torso_link_with_2dof_head" content_type="model/stl" file="torso_link_with_2dof_head.STL" />
     <mesh name="logo_link" content_type="model/stl" file="logo_link.STL" />
-    <mesh name="handle_link" content_type="model/stl" file="handle_link.STL" scale="0.001 0.001 0.001" />
+    <mesh name="handle_link" content_type="model/stl" file="handle_link.STL" />
     <mesh name="head_base_link_with_2dof_head" content_type="model/stl" file="head_base_link_with_2dof_head.STL" />
     <mesh name="neck_pitch_link_with_2dof_head" content_type="model/stl" file="neck_pitch_link_with_2dof_head.STL" />
     <mesh name="head_link_with_2dof_head" content_type="model/stl" file="head_link_with_2dof_head.STL" />
@@ -140,7 +140,7 @@
       <body name="waist_yaw_link">
         <inertial pos="0.003494 0.000233 0.018034" quat="0.289697 0.591001 -0.337795 0.672821" mass="0.214" diaginertia="0.000163531 0.000107714 0.000102205" />
         <joint name="waist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-2.618 2.618" actuatorfrcrange="-77 77" armature="0.01017" />
-        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="waist_yaw_custom" />
+        <geom pos="0 0 -0.003" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="waist_yaw_custom" />
         <body name="waist_roll_link" pos="-0.0039635 0 0.044">
           <inertial pos="0 2.3e-05 0" quat="0.5 0.5 -0.5 0.5" mass="0.086" diaginertia="8.245e-06 7.079e-06 6.339e-06" />
           <joint name="waist_roll_joint" pos="0 0 0" axis="1 0 0" range="-0.52 0.52" actuatorfrcrange="-90 90" armature="0.02136" />

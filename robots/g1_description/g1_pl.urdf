@@ -402,9 +402,9 @@
       <inertia ixx="0.00010673" ixy="2.703E-06" ixz="-7.631E-06" iyy="0.00010422" iyz="-2.01E-07" izz="0.0001625"/>
     </inertial>
     <visual>
-      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <origin xyz="0 0 -0.003" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/waist_yaw_custom.STL" scale="0.001 0.001 0.001"/>
+        <mesh filename="meshes/waist_yaw_custom.STL"/>
       </geometry>
       <material name="white"/>
     </visual>
@@ -492,7 +492,7 @@
     </collision>
   </link>
 
-  <!-- Handle fixed to torso; source STL uses millimeters. -->
+  <!-- Handle fixed to torso. -->
   <joint name="handle_joint" type="fixed">
     <origin xyz="-0.101086 -0.000002 0.274896" rpy="0 0 0"/>
     <parent link="torso_link"/>
@@ -507,14 +507,14 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/handle_link.STL" scale="0.001 0.001 0.001"/>
+        <mesh filename="meshes/handle_link.STL"/>
       </geometry>
       <material name="white"/>
     </visual>
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <mesh filename="meshes/handle_link.STL" scale="0.001 0.001 0.001"/>
+        <mesh filename="meshes/handle_link.STL"/>
       </geometry>
     </collision>
   </link>
